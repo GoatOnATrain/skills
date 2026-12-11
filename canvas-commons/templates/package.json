@@ -1,0 +1,27 @@
+{
+  "name": "canvas-commons-film",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "render": "node scripts/render.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@canvas-commons/2d": "0.4.0",
+    "@canvas-commons/core": "0.4.0"
+  },
+  "devDependencies": {
+    "@canvas-commons/editor": "0.4.0",
+    "@canvas-commons/vite-plugin": "0.4.0",
+    "@canvas-commons/webcodecs": "0.4.0",
+    "mediabunny": "^1.66.5",
+    "playwright-core": "^1.65.2",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.1"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
